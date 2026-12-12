@@ -5,7 +5,7 @@ video thumbnails: composition formulas, text limits, and readability checks
 at small sizes — so you pick between options by criteria, not gut feeling.
 
 This is the lite version of the thumbnail skill from the
-**Talking-Head Video Skills Pack**, a set of four skills for finishing
+**[Talking-Head Video Skills Pack](https://ryanverse843.gumroad.com/l/talking-head-skills)**, a set of four skills for finishing
 talking-head and short-form videos with a coding agent: packaging
 (captions, info cards, motion), thumbnails, Remotion programmatic video
 workflow, and a pre-publish QC checklist.
